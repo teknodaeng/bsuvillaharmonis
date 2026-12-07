@@ -17,4 +17,8 @@ DATABASE_URL = "libsql://bsuvh-aliefrahman.aws-ap-northeast-1.turso.io"
 # Izinkan semua domain frontend (Tencent Cloud EdgeOne, Cloudflare Pages, localhost):
 CORS_ORIGINS = "*"
 
+[observability.logs]
+enabled = true
+invocation_logs = true
+
 # Catatan: Rahasia (Secrets) tidak boleh ditulis di file ini, gunakan `wrangler secret`
